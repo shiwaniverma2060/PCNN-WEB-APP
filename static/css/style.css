@@ -1,0 +1,114 @@
+/* Base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+  color: #102a43;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card container */
+.container {
+  width: 200%;
+  max-width: 1800px;
+  min-height: 1000px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(16, 42, 67, 0.1);
+  padding: 30px 40px;
+}
+
+/* Header */
+.app-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+.app-header h1 {
+  font-size: 2.5rem;
+  color: #334e68;
+  text-decoration: underline;
+  letter-spacing: 1px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+form label {
+  font-size: 1.25rem;
+  color: #334e68;
+}
+form select,
+form input[type="file"],
+form button {
+  padding: 8px 12px;
+  font-size: 1.25rem;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  background: #f0f4f8;
+  color: #102a43;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+form button {
+  background: #334e68;
+  color: #fff;
+  border-color: #334e68;
+}
+form button:hover {
+  background: #243b53;
+  border-color: #243b53;
+}
+
+/* Comparison panels */
+#comparison {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+.panel {
+  flex: 1;
+  background: #f0f4f8;
+  border-radius: 8px;
+  text-align: center;
+  padding: 20px;
+}
+.panel h2 {
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+  color: #334e68;
+}
+
+/* NEW: fixed large frame for images */
+.img-frame {
+  width: 100%;
+  /* choose a height that’s large enough */
+  height: 600px;
+  background: #fff;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.img-frame img {
+  /* contain ensures the full image fits */
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}

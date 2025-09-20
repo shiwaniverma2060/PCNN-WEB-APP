@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PCNN Image Enhancer</title>
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}"
+  />
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <h1>PCNN Image Enhancer</h1>
+    </header>
+
+    <form id="upload-form" method="POST" enctype="multipart/form-data">
+      <label>
+        Choose image type:
+        <select name="preset">
+          {% for p in presets %}
+            <option value="{{ p }}">{{ p.capitalize() }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <input type="file" name="image" accept="image/*" required />
+      <button type="submit">Enhance</button>
+    </form>
+
+    <div id="comparison">
+      <div class="panel">
+        <h2>Original</h2>
+        <!-- Add a wrapper to force the panel to a fixed large size -->
+        <div class="img-frame">
+          <img id="original-img" src="" alt="Original Image" />
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Enhanced</h2>
+        <div class="img-frame">
+          <img id="enhanced-img" src="" alt="Enhanced Image" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
